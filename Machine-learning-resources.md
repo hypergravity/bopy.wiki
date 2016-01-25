@@ -2,6 +2,9 @@
 - [scikit-learn](http://scikit-learn.org/stable/): a powerful python package designed for machine learning (ML)
 - [astroML](http://www.astroml.org/): designed for astronomical ML
 - [seaborn](http://stanford.edu/~mwaskom/software/seaborn/#) (statistical data visualization)
+- [lightning](http://lightning-viz.org/lightning-python/) visualizing tool
+
+## Videos
 - dataschool / ISLR: 
  - https://www.youtube.com/channel/UCnVzApLJE2ljPZSeQylSEyg
  - http://www.dataschool.io/
