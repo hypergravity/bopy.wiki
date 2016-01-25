@@ -9,3 +9,4 @@
 ## Books
 - ESLII: http://statweb.stanford.edu/~tibs/ElemStatLearn/
 - ISLR: http://www-bcf.usc.edu/~gareth/ISL/
+- [Ivezic et al. 2014](http://press.princeton.edu/titles/10159.html) Statistics, Data Mining, and Machine Learning in Astronomy
