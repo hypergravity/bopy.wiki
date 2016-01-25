@@ -15,7 +15,7 @@
 ### Books
 - ESLII: http://statweb.stanford.edu/~tibs/ElemStatLearn/
 - ISLR: http://www-bcf.usc.edu/~gareth/ISL/
-- 
+ 
 
 ## MCMC
 - emcee
