@@ -5,7 +5,7 @@
 - [lightning](http://lightning-viz.org/lightning-python/) visualizing tool
 
 ## Videos
-- dataschool / ISLR: 
+- dataschool: 
  - https://www.youtube.com/channel/UCnVzApLJE2ljPZSeQylSEyg
  - http://www.dataschool.io/
 
