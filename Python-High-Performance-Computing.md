@@ -34,7 +34,12 @@ Available packages/modules:
 1. mpi4py
 
 ## MapReduce/Hadoop/IPython
-Although it is possible to have ~100-1000 core in the available computer cluster, it could be harder to own/manage an even larger cluster/cloud. So MapReduce and Hadoop is not relevant to small-scale scientific problems. But IPython learns somewhat the ideas of MapReduce/Hadoop
+Although it is possible to have ~100-1000 core in the available computer cluster, it could be harder to own/manage an even larger cluster/cloud (I think to most astronomers only <100 cores are available, through workstation or mini-cluster of computers). So MapReduce and Hadoop is not relevant to small-scale scientific problems. But IPython learns somewhat the ideas of MapReduce/Hadoop. It is good with some experience with ipyparallel (formerly named IPython.parallel, but isolated now). 
+
+The ipyparallel implements a cluster in server-client mode. The way to start is to type `ipcluster start -n 24` in terminal. The point here is that the ipyparallel supports SMP/MPI/ssh/PBS, and also the EC2 cluster.
+
+# Performance enhancement using Cython
+It is inevitable to mention Cython, which is excellent extension of Python to enhance the performance directly. 
 
 
 
