@@ -1,10 +1,12 @@
 Although Python is not that efficient as C/C++ or Fortran, it is very easy-to-use and easy-to-understand and very easy to develop. Lots of Python packages/modules are available for various purposes, making it easy for you to do almost anything you want.
 
-In scientific computing field, as one of the two dominant high-level interpreted languages (MATLAB and Python), Python takes advantages of its open source nature and develops very fast. It is possible to build a program using Python with high performance through various ways, i.e., multi-processing, distributed computing, etc.
+In scientific computing field, as one of the two dominant high-level interpreted languages (MATLAB and Python), Python takes advantages of its open source nature and develops very fast. It is possible to build a program using Python with high performance through various ways, i.e., integration of C/C++ code, multi-processing, distributed computing, etc.
+
+# Parallel computing
 
 ## Single core CPU
 
-This is embarrassing and really out of date. Concurrent (time sliced, thus pseodo-parallel) programming is possible, but only if you focus on the start time of all tasks. No real speed up in terms of FLOPS.
+This is embarrassing and really out of date (even Raspberry PI equips a multi-core ARM CPU!). Concurrent (time sliced, thus pseodo-parallel) programming is possible, but only if you focus on the start time of all tasks. No real speed up in terms of FLOPS.
 
 
 ## **SMP** (e.g., multi-core computer)
@@ -12,20 +14,28 @@ This is embarrassing and really out of date. Concurrent (time sliced, thus pseod
 On a **SMP** (systems with multi-processors), the easiest way is to do multi-threading / multi-processing. Unfortunately, due to the GIL in CPython, it is not possible to get any gain on speed using multi-threading (this is a big issue). Therefore, the multi-processing is preferred. But note that the memory is not shared between processes. 
 
 Available packages/modules:
+
+1. concurrent
 1. threading / _thread
 1. multiprocessing
+1. joblib
 1. parallelpython (pp)
 
-Handy ones:
 
+## distributed computing (e.g., computer cluster)
+Computer clusters are ubiquitous now. It is possible to get your code evaluated on different nodes. Most packages/modules accept instructions in a task form, then distribute tasks on different cores/nodes. Communications are implemented as PIPEs (in Celery).
 
-## distributed (e.g., computer cluster)
+In MPI standard (which is the leading standard for message-passing parallel), there are implementations of Point-to-Point / Collective / One-sided communications. Most of them are save and easy-to-use. Among the several available framework, MPI is proved to be one of the most efficient ones. So feel free to use it.
 
 Available packages/modules:
+
 1. parallelpython (pp)
 1. Celery
+1. mpi4py
+
+## MapReduce/Hadoop/IPython
+Although it is possible to have ~100-1000 core in the available computer cluster, it could be harder to own/manage an even larger cluster/cloud. So MapReduce and Hadoop is not relevant to small-scale scientific problems. But IPython learns somewhat the ideas of MapReduce/Hadoop
 
 
 
-- distributed
- - mpi4py
+
