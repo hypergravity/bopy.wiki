@@ -58,6 +58,14 @@ To batch your jobs, you have to submit your shell scripts with the command `qsub
 ## MPI
 MPI is the leading standard of parallel computing now. MPI can be used in torque/PBS system and jobs can be submitted using `qsub`
 
+References:
+
+* [MPI Forum](https://www.mpi-forum.org/)
+* [openMPI](https://www.open-mpi.org/)
+* [mpi4py](https://pythonhosted.org/mpi4py/)
+* An Introduction to Parallel Programming, Peter S. Pacheco
+* Using MPI, second ed., W. Gropp et al.
+* Using MPI-2, W. Gropp et al.
 
 
 
