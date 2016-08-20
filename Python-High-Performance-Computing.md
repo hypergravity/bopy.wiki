@@ -22,7 +22,7 @@ Available packages/modules:
 1. parallelpython (pp)
 
 
-## distributed computing (e.g., computer cluster)
+## Distributed computing (e.g., computer cluster)
 Computer clusters are ubiquitous now. It is possible to get your code evaluated on different nodes. Most packages/modules accept instructions in a task form, then distribute tasks on different cores/nodes. Communications are implemented as PIPEs (in Celery).
 
 In MPI standard (which is the leading standard for message-passing parallel), there are implementations of Point-to-Point / Collective / One-sided communications. Most of them are save and easy-to-use. Among the several available framework, MPI is proved to be one of the most efficient ones. So feel free to use it.
@@ -33,34 +33,30 @@ Available packages/modules:
 1. Celery
 1. mpi4py
 
-## MapReduce/Hadoop/IPython
+## IPython/MapReduce/Hadoop
 Although it is possible to have ~100-1000 core in the available computer cluster, it could be harder to own/manage an even larger cluster/cloud (I think to most astronomers only <100 cores are available, through workstation or mini-cluster of computers). So MapReduce and Hadoop is not relevant to small-scale scientific problems. But IPython learns somewhat the ideas of MapReduce/Hadoop. It is good with some experience with ipyparallel (formerly named IPython.parallel, but isolated now). 
 
 The ipyparallel implements a cluster in server-client mode. The way to start is to type `ipcluster start -n 24` in terminal. The point here is that the ipyparallel supports SMP/MPI/ssh/PBS, and also the EC2 cluster.
 
 
-***
+## Other ways to do parallel
+One of the other ways to do parallel is to use **GPU**.
 
 
-## Performance enhancement using Cython
+## Performance enhancement by integration of compiled languages
 It is inevitable to mention Cython, which is excellent extension of Python to enhance the performance directly. At least without the dynamical type of python objects the code will have 30-70% speed up.
 
+Also, SWIG and F2PY are useful to integrate C/C++ and Fortran into pure Python, respectively.
+
+***
+
+# Other things you want to know
 ## Torque/PBS
 This is not related to Python but the torque/PBS system is ubiquitous on computer clusters in all scales.
 To batch your jobs, you have to submit your shell scripts with the command `qsub`.
 
 ## MPI
 MPI is the leading standard of parallel computing now. MPI can be used in torque/PBS system and jobs can be submitted using `qsub`
-
-
-***
-
-# Other ways to do parallel
-
-## GPU
-One of the other ways to do parallel is to use GPU.
-
-
 
 
 
