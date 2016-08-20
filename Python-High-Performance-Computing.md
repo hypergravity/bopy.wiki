@@ -38,15 +38,28 @@ Although it is possible to have ~100-1000 core in the available computer cluster
 
 The ipyparallel implements a cluster in server-client mode. The way to start is to type `ipcluster start -n 24` in terminal. The point here is that the ipyparallel supports SMP/MPI/ssh/PBS, and also the EC2 cluster.
 
-# Performance enhancement using Cython
+
+***
+
+
+## Performance enhancement using Cython
 It is inevitable to mention Cython, which is excellent extension of Python to enhance the performance directly. At least without the dynamical type of python objects the code will have 30-70% speed up.
 
-# Torque/PBS
+## Torque/PBS
 This is not related to Python but the torque/PBS system is ubiquitous on computer clusters in all scales.
 To batch your jobs, you have to submit your shell scripts with the command `qsub`.
 
-# MPI
+## MPI
 MPI is the leading standard of parallel computing now. MPI can be used in torque/PBS system and jobs can be submitted using `qsub`
+
+
+***
+
+# Other ways to do parallel
+
+## GPU
+One of the other ways to do parallel is to use GPU.
+
 
 
 
